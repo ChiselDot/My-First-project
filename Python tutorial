@@ -1,0 +1,29 @@
+import tkinter as tk
+import random as r
+
+
+window = tk.Tk()
+window.title("Clickable Text")
+canvas = tk.Canvas(window, width=400, height=400)
+window.geometry("400x400")
+
+label = tk.Label(window, text="Hello", font=("Arial", 24))
+label.pack(pady=20)
+label1 = tk.Label(window, text="Please click the box", font=("Courier", 24))
+label1.pack(pady=30)
+
+label2 = tk.Label(window, text="Test Box" , font=("Arial", 24))
+label2.pack(pady=30)
+
+
+def punch():
+    new_window = tk.Tk()
+    new_window.title("Opened_Box")
+    new_window.geometry("400x400")
+    canva = tk.Canvas(new_window, width=400, height=400)
+    label3 = tk.Label(new_window, text="Hidden Text", width = 500 , height = 500 ,  font=("Arial",50, "bold", "italic"))
+    label3.pack(ipady=20)
+button_punch = tk.Button(window, text="Click Here😮", command=punch , font=("Arial", 24))
+button_punch.pack(pady=20)
+window.mainloop()
+
