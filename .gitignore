@@ -1,0 +1,19 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environments (where your packages are installed)
+venv/
+.venv/
+env/
+ENV/
+
+# Environment variables and secrets (passwords, API keys)
+.env
+.env.local
+
+# IDE-specific folders (VS Code, PyCharm)
+.vscode/
+.idea/
